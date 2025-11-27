@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myproject</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav id="desktop-nav">
+            <div class="logo">Manuel-T Photography</div>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-socials">
+                <a href="https://github.com" aria-label="GitHub">
+                    <img src="assets/github.png" alt="GitHub icon" class="icon">
+                </a>
+                <a href="https://www.linkedin.com" aria-label="LinkedIn">
+                    <img src="assets/linkedin.png" alt="LinkedIn icon" class="icon">
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="section hero">
+            <div class="hero-text">
+                <p class="eyebrow">Creative Developer</p>
+                <h1>Building vibrant web experiences with a human touch.</h1>
+                <p class="lede">I craft responsive, fast, and friendly interfaces that put your story front and center.</p>
+                <div class="btn-row">
+                    <a class="btn primary" href="assets/resume-example.pdf" download>Download Resume</a>
+                    <a class="btn ghost" href="mailto:manuel@example.com">Email Me</a>
+                </div>
+                <div class="chip-row">
+                    <span class="chip">Graphic Designer</span>
+                    <span class="chip">UI/UX</span>
+                    <span class="chip">Accessibility</span>
+                </div>
+            </div>
+            <div class="hero-media">
+                <div class="glow"></div>
+                <img src="assets/Passport-Picture.png" alt="Portrait of Manuel" class="hero-img">
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="section-header">
+                <p class="eyebrow">About</p>
+                <h2>Curious maker who loves clear, bold design.</h2>
+                <p class="lede">From first sketch to shipped product, I align teams around purposeful design choices and reliable code.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image card">
+                    <img src="assets/IMG_5807 3.jpg" alt="Teamwork illustration">
+                </div>
+                <div class="about-copy">
+                    <div class="card highlight">
+                        <div class="card-icon">
+                            <img src="assets/experience.png" alt="Experience icon">
+                        </div>
+                        <div>
+                            <h3>Experience</h3>
+                            <p>3+ years delivering pixel-perfect web apps for startups and agencies.</p>
+                        </div>
+                    </div>
+                    <div class="card highlight">
+                        <div class="card-icon">
+                            <img src="assets/education.png" alt="Education icon">
+                        </div>
+                        <div>
+                            <h3>Education</h3>
+                            <p>B.S. in Computer Science with a focus on human-centered design.</p>
+                        </div>
+                    </div>
+                    <p class="body-text">I enjoy prototyping ideas quickly, collaborating closely with designers, and iterating with real feedback. When not coding, you can find me exploring new color palettes and motion studies.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <div class="section-header">
+                <p class="eyebrow">Experience</p>
+                <h2>What I work with</h2>
+                <p class="lede">Tools and technologies that keep my builds fast, polished, and maintainable.</p>
+            </div>
+            <div class="pill-grid">
+                <article class="pill">
+                    <img src="assets/checkmark.png" alt="Checkmark" class="icon small">
+                    <div>
+                        <h3>JavaScript / TypeScript</h3>
+                        <p>ESNext patterns, modular architectures, and API-driven apps.</p>
+                    </div>
+                </article>
+                <article class="pill">
+                    <img src="assets/checkmark.png" alt="Checkmark" class="icon small">
+                    <div>
+                        <h3>React</h3>
+                        <p>Component systems, state management, and accessible UI flows.</p>
+                    </div>
+                </article>
+                <article class="pill">
+                    <img src="assets/checkmark.png" alt="Checkmark" class="icon small">
+                    <div>
+                        <h3>CSS / Animations</h3>
+                        <p>Modern layouts, fluid motion, and responsive design tokens.</p>
+                    </div>
+                </article>
+                <article class="pill">
+                    <img src="assets/checkmark.png" alt="Checkmark" class="icon small">
+                    <div>
+                        <h3>Backend Basics</h3>
+                        <p>RESTful services, Node.js tooling, and clean API contracts.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-header">
+                <p class="eyebrow">Projects</p>
+                <h2>Recent builds</h2>
+                <p class="lede">A few highlights that blend storytelling, interaction, and polish.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project card">
+                    <div class="project-image">
+                        <img src="assets/project-1.png" alt="Project preview 1">
+                    </div>
+                    <div class="project-content">
+                        <h3>Interactive Portfolio</h3>
+                        <p>Showcase site with micro-interactions, smooth scroll, and theme toggles.</p>
+                        <div class="project-links">
+                            <a class="btn ghost" href="#">View Live</a>
+                            <a class="btn text" href="#">Code</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project card">
+                    <div class="project-image">
+                        <img src="assets/project-2.png" alt="Project preview 2">
+                    </div>
+                    <div class="project-content">
+                        <h3>Product Landing</h3>
+                        <p>Conversion-focused layout with modular sections and A/B tested CTAs.</p>
+                        <div class="project-links">
+                            <a class="btn ghost" href="#">View Live</a>
+                            <a class="btn text" href="#">Code</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project card">
+                    <div class="project-image">
+                        <img src="assets/project-3.png" alt="Project preview 3">
+                    </div>
+                    <div class="project-content">
+                        <h3>Dashboard UI</h3>
+                        <p>Data-rich experience with reusable charts, filters, and adaptive layouts.</p>
+                        <div class="project-links">
+                            <a class="btn ghost" href="#">View Live</a>
+                            <a class="btn text" href="#">Code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="section-header">
+                <p class="eyebrow">Contact</p>
+                <h2>Let us build something great</h2>
+                <p class="lede">Drop a note and I will respond within one business day.</p>
+            </div>
+            <div class="contact-grid">
+                <a class="contact-card" href="mailto:manuel@example.com">
+                    <img src="assets/email.png" alt="Email icon" class="icon">
+                    <div>
+                        <p class="label">Email</p>
+                        <p class="strong">manueltkboah@gmail.com</p>
+                    </div>
+                </a>
+                <a class="contact-card" href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+                    <img src="assets/linkedin.png" alt="LinkedIn icon" class="icon">
+                    <div>
+                        <p class="label">LinkedIn</p>
+                        <p class="strong">@manuel</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Manuel. Bold Designs.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
